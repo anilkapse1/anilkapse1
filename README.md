@@ -8,8 +8,8 @@
 
 
 
-- 🌱 I’m currently learning **MERN**
-
+- 🌱 I’m currently posted as a Senior Software Engineer, specializing in React development
+  
 - 👨‍💻 All of my projects are available at [https://anilkapse1.github.io/kapsecode/](https://anilkapse1.github.io/kapsecode/)
 
 - 💬 Ask me about **HTML, CSS, JavaScript, ES6, Bootstrap, SCSS, React, Node, ExpressJs, MongoDB**
