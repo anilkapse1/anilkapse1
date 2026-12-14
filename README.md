@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Anil Kapse</h1>
 
 <h3 align="center">
-  A passionate frontend developer from India, Gujarat, My Job Is Essentially To Turn Designs/Business Idea Into Reality Via Code And Enable User To Interact With A Data In A Safe And User-Friendly Way.
+  an AI Engineer passionate about building intelligent applications and turning ideas into AI-powered solutions
 </h3>
 
 
